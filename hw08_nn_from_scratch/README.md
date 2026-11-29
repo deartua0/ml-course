@@ -7,7 +7,7 @@
 - `test_modules.ipynb` — исходные проверки со сравнением с PyTorch.
 - `run_tests.py` — запуск базовых проверок против `modules.py`.
 - `test_gradients.py` — численные производные, устойчивость и пробное обучение на синтетических данных; нужен только NumPy.
-- `main_notebook.ipynb`, `mnist.py` — исходные материалы для последующих экспериментов с MNIST в лабораторной 2; эксперименты ещё не заполнены.
+- [main_notebook.ipynb](main_notebook.ipynb) — эксперименты на MNIST для hw08 и первой части лабораторной 2, сравнение итоговых моделей на NumPy и PyTorch. Данные загружает `mnist.py`.
 
 Реализованы Linear, Sequential, SoftMax, LogSoftMax, BatchNormalization,
 ChannelwiseScaling, Dropout, ReLU, LeakyReLU, ELU, SoftPlus, MSE, оба варианта
